@@ -1,4 +1,7 @@
-ul{
+body{
+      background: linear-gradient(90deg,magenta,royalblue);
+}
+.nav-bar{
     list-style: none;
     display: flex;
     flex-direction: row;
@@ -6,8 +9,11 @@ ul{
     gap: 40px;
     margin-left: 30%;
     padding-top: 10px;
+    cursor: pointer;
 }
-
+li{
+    color: white;
+}
 nav{
     display: flex;
     flex-direction: row;
@@ -20,13 +26,85 @@ nav{
     height: 35px;
     border-radius: 20px;
     border: 1px;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
 
 }
 .login{
     margin-left: 0;
     margin-left: 40px;
+    background-color: rgb(63, 63, 215);
+    color: white;
+}
+.login:hover{
+    background-color: green;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+}
+.sign{
+    background-color: rgb(193, 142, 45);
+    color: white;
+}
+.sign:hover{
+    background-color: teal;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
 }
 input{
-    margin-left: 75%;
+    outline: none;
+    width: 350px;
+    height: 30px;
+    padding-left: 20px;
+    margin-top: 30px;
+    border: 1px solid;
+    border-radius: 20px;
+    font-size: 16px;
+    border-color: grey;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);;
+}
+input::placeholder{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: grey;
+}
+button{
+    width: 75px;
+    height: 30px;
+    background-color:royalblue;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-radius 0.2s,color 0.2s;
+}
+button:hover{
+    color: white;
+    border-radius: 5px;
+    box-shadow:0 10px 10px rgba(0, 0, 0, 0.3); 
+}
+h2{
+    margin-left: 10px;
     margin-top: 30px;
 }
+.category{
+    margin-top: 25px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    width: 70%;
+    margin-left: 150px;
+}
+
+.list{
+    list-style: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3) ;
+    border-radius: 20px;
+    padding: 15px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.u-list{
+    display: flex;
+    gap: 150px;
+}
+.list:hover{
+    transform: scale(1.2);
+}
+

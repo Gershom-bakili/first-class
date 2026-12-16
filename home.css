@@ -44,17 +44,23 @@ h2{
     margin-top: 20px;
     margin-left: 10px;
 }
+.down{
+    display: grid;
+    grid-template-columns: 50px 50px;
+}
 .picture{
+    display: inline-block;
     margin-left: 10px;
-    width: 50px;
+    width: 40px;
     border-radius: 25px;
     margin-top: 0;
 }
-.author{
-    width: 50px;
-}
 .details{
-    margin-left: 70px;
+    width: 300px;
+}
+.author{
+    width: 40px;
+    margin-top: 20px;
 }
 .video-preview{
     display: inline-block;
